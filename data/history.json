@@ -2446,5 +2446,21 @@
     "price": 398.99,
     "currency": "EUR",
     "checkedAt": "2027-01-01T13:27:21.172Z"
+  },
+  {
+    "store": "Jimms",
+    "url": "https://www.jimms.fi/fi/Product/Show/178284/kf556c40bb-16/kingston-16gb-1-x-16gb-fury-beast-ddr5-5600mhz-cl40-1-25v-musta",
+    "title": "Kingston 16GB (1 x 16GB) FURY Beast, DDR5 5600MHz, CL40, 1.25V, musta - 424,90€",
+    "price": 424.9,
+    "currency": "EUR",
+    "checkedAt": "2027-01-01T22:36:40.085Z"
+  },
+  {
+    "store": "Verkkokauppa.com",
+    "url": "https://www.verkkokauppa.com/fi/product/756439/Kingston-FURY-Beast-DDR5-5600-MHz-CL40-16-Gt-muistimoduli",
+    "title": "Kingston FURY Beast DDR5 5600 MHz CL40 16 Gt -muistimoduli 398,99",
+    "price": 398.99,
+    "currency": "EUR",
+    "checkedAt": "2027-01-01T22:36:42.504Z"
   }
 ]
